@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Log In de prueba</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <div class="contenedor">
+        <h2>Iniciar Sesión</h2>
+
+        <form id="formLogin">
+
+            <div class="grupo-formulario">
+                <label for="correoLogin">Correo</label>
+                <input type="text" id="correoLogin" placeholder="tu@correo.com">
+                <span class="mensaje-error" id="correo-error">Correo no válido</span>
+            </div>
+
+            <div class="grupo-formulario">
+                <label for="passwordLogin">Contraseña</label>
+                <input type="password" id="passwordLogin" placeholder="Mínimo 8 caracteres">
+                <span class="mensaje-error" id="password-login-error">Contraseña no válida</span>
+            </div>
+
+            <button type="button" onclick="validarLogin()">Entrar</button>
+        </form>
+
+        <a href="index.html">Regresar</a>
+    </div>
+
+    <script src="js/utileria.js"></script>
+    <script src="js/login.js"></script>
+</body>
+</html>
